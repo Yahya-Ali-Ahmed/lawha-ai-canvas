@@ -1,0 +1,212 @@
+{
+  "measuredAt": "2026-12-18T18:09:30.303Z",
+  "model": "gemini-flash-lite-latest",
+  "temperature": 0,
+  "totalCases": 12,
+  "records": [
+    {
+      "id": "g01_countdown_tr",
+      "op": "create",
+      "type": "countdown",
+      "target_id": null,
+      "schemaValid": true,
+      "opMatch": true,
+      "typeMatch": true,
+      "usage": {
+        "model": "gemini-flash-lite-latest",
+        "promptTokens": 668,
+        "candidatesTokens": 115,
+        "totalTokens": 783,
+        "estimatedCostUsd": 0.000113,
+        "latencyMs": 6256
+      }
+    },
+    {
+      "id": "g02_todo_tr",
+      "op": "create",
+      "type": "todo",
+      "target_id": null,
+      "schemaValid": true,
+      "opMatch": true,
+      "typeMatch": true,
+      "usage": {
+        "model": "gemini-flash-lite-latest",
+        "promptTokens": 661,
+        "candidatesTokens": 134,
+        "totalTokens": 795,
+        "estimatedCostUsd": 0.00012,
+        "latencyMs": 1168
+      }
+    },
+    {
+      "id": "g03_weather_tr",
+      "op": "create",
+      "type": "weather",
+      "target_id": null,
+      "schemaValid": true,
+      "opMatch": true,
+      "typeMatch": true,
+      "usage": {
+        "model": "gemini-flash-lite-latest",
+        "promptTokens": 647,
+        "candidatesTokens": 90,
+        "totalTokens": 737,
+        "estimatedCostUsd": 0.000101,
+        "latencyMs": 3402
+      }
+    },
+    {
+      "id": "g04_prayer_ar",
+      "op": "create",
+      "type": "prayer_times",
+      "target_id": null,
+      "schemaValid": true,
+      "opMatch": true,
+      "typeMatch": true,
+      "usage": {
+        "model": "gemini-flash-lite-latest",
+        "promptTokens": 660,
+        "candidatesTokens": 108,
+        "totalTokens": 768,
+        "estimatedCostUsd": 0.000109,
+        "latencyMs": 1168
+      }
+    },
+    {
+      "id": "g05_currency_ar",
+      "op": "create",
+      "type": "currency",
+      "target_id": null,
+      "schemaValid": true,
+      "opMatch": true,
+      "typeMatch": true,
+      "usage": {
+        "model": "gemini-flash-lite-latest",
+        "promptTokens": 664,
+        "candidatesTokens": 97,
+        "totalTokens": 761,
+        "estimatedCostUsd": 0.000105,
+        "latencyMs": 6595
+      }
+    },
+    {
+      "id": "g06_clock_en",
+      "op": "create",
+      "type": "clock",
+      "target_id": null,
+      "schemaValid": true,
+      "opMatch": true,
+      "typeMatch": true,
+      "usage": {
+        "model": "gemini-flash-lite-latest",
+        "promptTokens": 651,
+        "candidatesTokens": 120,
+        "totalTokens": 771,
+        "estimatedCostUsd": 0.000113,
+        "latencyMs": 1453
+      }
+    },
+    {
+      "id": "g07_habit_tr",
+      "op": "create",
+      "type": "habit",
+      "target_id": null,
+      "schemaValid": true,
+      "opMatch": true,
+      "typeMatch": true,
+      "usage": {
+        "model": "gemini-flash-lite-latest",
+        "promptTokens": 659,
+        "candidatesTokens": 110,
+        "totalTokens": 769,
+        "estimatedCostUsd": 0.00011,
+        "latencyMs": 3817
+      }
+    },
+    {
+      "id": "g08_note_ar",
+      "op": "create",
+      "type": "note",
+      "target_id": null,
+      "schemaValid": true,
+      "opMatch": true,
+      "typeMatch": true,
+      "usage": {
+        "model": "gemini-flash-lite-latest",
+        "promptTokens": 659,
+        "candidatesTokens": 97,
+        "totalTokens": 756,
+        "estimatedCostUsd": 0.000105,
+        "latencyMs": 15994
+      }
+    },
+    {
+      "id": "g09_link_en",
+      "op": "create",
+      "type": "link",
+      "target_id": null,
+      "schemaValid": true,
+      "opMatch": true,
+      "typeMatch": true,
+      "usage": {
+        "model": "gemini-flash-lite-latest",
+        "promptTokens": 663,
+        "candidatesTokens": 106,
+        "totalTokens": 769,
+        "estimatedCostUsd": 0.000109,
+        "latencyMs": 2867
+      }
+    },
+    {
+      "id": "g10_chart_en",
+      "op": "create",
+      "type": "chart",
+      "target_id": null,
+      "schemaValid": true,
+      "opMatch": true,
+      "typeMatch": true,
+      "usage": {
+        "model": "gemini-flash-lite-latest",
+        "promptTokens": 670,
+        "candidatesTokens": 131,
+        "totalTokens": 801,
+        "estimatedCostUsd": 0.000119,
+        "latencyMs": 1073
+      }
+    },
+    {
+      "id": "g11_update_countdown_tr",
+      "op": "update",
+      "type": "countdown",
+      "target_id": "w_countdown_1",
+      "schemaValid": true,
+      "opMatch": true,
+      "typeMatch": true,
+      "usage": {
+        "model": "gemini-flash-lite-latest",
+        "promptTokens": 740,
+        "candidatesTokens": 137,
+        "totalTokens": 877,
+        "estimatedCostUsd": 0.000129,
+        "latencyMs": 6183
+      }
+    },
+    {
+      "id": "g12_delete_weather_tr",
+      "op": "delete",
+      "type": null,
+      "target_id": "w_weather_1",
+      "schemaValid": true,
+      "opMatch": true,
+      "typeMatch": true,
+      "usage": {
+        "model": "gemini-flash-lite-latest",
+        "promptTokens": 704,
+        "candidatesTokens": 81,
+        "totalTokens": 785,
+        "estimatedCostUsd": 0.000103,
+        "latencyMs": 3477
+      }
+    }
+  ]
+}
