@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+dist/
+.vercel/
+
+# Secrets & Environment (NEVER commit .env)
+.env
+.env.local
+.env.*.local
+*.env
+
+# Test & video outputs
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+*.webm
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.log

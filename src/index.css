@@ -1,0 +1,36 @@
+@import 'react-grid-layout/css/styles.css';
+@import 'react-resizable/css/styles.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+.lawha-grid-bg {
+  background-color: #0b0f17;
+  background-image: radial-gradient(rgba(148, 163, 184, 0.14) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.react-grid-item.react-grid-placeholder {
+  background: rgba(16, 185, 129, 0.16) !important;
+  border: 1px dashed rgba(16, 185, 129, 0.6) !important;
+  border-radius: 1rem !important;
+}
+
+.react-resizable-handle {
+  opacity: 0.55;
+  transition: opacity 0.15s ease;
+}
+
+.react-grid-item:hover .react-resizable-handle {
+  opacity: 1;
+}
+
+.react-resizable-handle::after {
+  border-right-color: #10b981 !important;
+  border-bottom-color: #10b981 !important;
+}
