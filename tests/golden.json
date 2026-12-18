@@ -1,0 +1,258 @@
+[
+  {
+    "id": "g01_countdown_tr",
+    "locale": "tr",
+    "prompt": "Final sınavıma geri sayım koy (2027-01-15 saat 09:00)",
+    "expectedOp": "create",
+    "expectedType": "countdown",
+    "expectedWidget": {
+      "type": "countdown",
+      "title": "Final Sınavı",
+      "w": 4,
+      "h": 3,
+      "props": {
+        "targetIso": "2027-01-15T09:00:00+03:00",
+        "eventLabel": "YZM301 Final",
+        "showProgress": false
+      }
+    }
+  },
+  {
+    "id": "g02_todo_tr",
+    "locale": "tr",
+    "prompt": "Bugünkü yapılacaklarım: Raporu bitir, sunumu hazırla, kod incele",
+    "expectedOp": "create",
+    "expectedType": "todo",
+    "expectedWidget": {
+      "type": "todo",
+      "title": "Bugünkü Yapılacaklarım",
+      "w": 4,
+      "h": 4,
+      "props": {
+        "items": [
+          { "id": "t1", "text": "Raporu bitir", "done": false },
+          { "id": "t2", "text": "Sunumu hazırla", "done": false },
+          { "id": "t3", "text": "Kod incele", "done": false }
+        ],
+        "showProgress": true
+      }
+    }
+  },
+  {
+    "id": "g03_weather_tr",
+    "locale": "tr",
+    "prompt": "İstanbul hava durumu nasıl?",
+    "expectedOp": "create",
+    "expectedType": "weather",
+    "expectedWidget": {
+      "type": "weather",
+      "title": "İstanbul Hava Durumu",
+      "w": 4,
+      "h": 3,
+      "props": {
+        "city": "Istanbul",
+        "country": "Turkey",
+        "unit": "C",
+        "showForecast": true
+      }
+    }
+  },
+  {
+    "id": "g04_prayer_ar",
+    "locale": "ar",
+    "prompt": "أضف أوقات الصلاة في مكة المكرمة مع التاريخ الهجري",
+    "expectedOp": "create",
+    "expectedType": "prayer_times",
+    "expectedWidget": {
+      "type": "prayer_times",
+      "title": "مواقيت الصلاة - مكة",
+      "w": 4,
+      "h": 4,
+      "props": {
+        "city": "Makkah",
+        "country": "Saudi Arabia",
+        "method": 4,
+        "showHijri": true
+      }
+    }
+  },
+  {
+    "id": "g05_currency_ar",
+    "locale": "ar",
+    "prompt": "سعر صرف 100 دولار أمريكي مقابل الليرة التركية والريال السعودي والدرهم",
+    "expectedOp": "create",
+    "expectedType": "currency",
+    "expectedWidget": {
+      "type": "currency",
+      "title": "أسعار الصرف",
+      "w": 4,
+      "h": 3,
+      "props": {
+        "base": "USD",
+        "targets": ["TRY", "SAR", "AED"],
+        "amount": 100
+      }
+    }
+  },
+  {
+    "id": "g06_clock_en",
+    "locale": "en",
+    "prompt": "World clock for Istanbul, Riyadh, and Dubai",
+    "expectedOp": "create",
+    "expectedType": "clock",
+    "expectedWidget": {
+      "type": "clock",
+      "title": "MENA & TR Clocks",
+      "w": 4,
+      "h": 3,
+      "props": {
+        "zones": [
+          { "label": "Istanbul", "timeZone": "Europe/Istanbul" },
+          { "label": "Riyadh", "timeZone": "Asia/Riyadh" },
+          { "label": "Dubai", "timeZone": "Asia/Dubai" }
+        ],
+        "hour12": false
+      }
+    }
+  },
+  {
+    "id": "g07_habit_tr",
+    "locale": "tr",
+    "prompt": "Günlük 8 bardak su içme alışkanlığı takipçisi ekle",
+    "expectedOp": "create",
+    "expectedType": "habit",
+    "expectedWidget": {
+      "type": "habit",
+      "title": "Su İçme Takibi",
+      "w": 4,
+      "h": 3,
+      "props": {
+        "habitName": "Su içme",
+        "targetPerDay": 8,
+        "unit": "bardak",
+        "currentCount": 0,
+        "streakDays": 1,
+        "showProgress": true
+      }
+    }
+  },
+  {
+    "id": "g08_note_ar",
+    "locale": "ar",
+    "prompt": "دوّن ملاحظة سريعة: اجتماع المشروع الساعة السادسة مساءً",
+    "expectedOp": "create",
+    "expectedType": "note",
+    "expectedWidget": {
+      "type": "note",
+      "title": "ملاحظة سريعة",
+      "w": 4,
+      "h": 3,
+      "props": {
+        "text": "اجتماع المشروع الساعة السادسة مساءً",
+        "color": "emerald",
+        "tag": "عمل"
+      }
+    }
+  },
+  {
+    "id": "g09_link_en",
+    "locale": "en",
+    "prompt": "Save a bookmark card to https://github.com/Yahya-Ali-Ahmed titled My GitHub Profile",
+    "expectedOp": "create",
+    "expectedType": "link",
+    "expectedWidget": {
+      "type": "link",
+      "title": "My GitHub Profile",
+      "w": 3,
+      "h": 2,
+      "props": {
+        "url": "https://github.com/Yahya-Ali-Ahmed",
+        "label": "Yahya-Ali-Ahmed on GitHub",
+        "category": "Code"
+      }
+    }
+  },
+  {
+    "id": "g10_chart_en",
+    "locale": "en",
+    "prompt": "Create a bar chart of weekly study hours: Mon 3, Tue 5, Wed 4, Thu 6, Fri 2",
+    "expectedOp": "create",
+    "expectedType": "chart",
+    "expectedWidget": {
+      "type": "chart",
+      "title": "Weekly Study Hours",
+      "w": 6,
+      "h": 4,
+      "props": {
+        "chartType": "bar",
+        "unit": "hrs",
+        "data": [
+          { "label": "Mon", "value": 3 },
+          { "label": "Tue", "value": 5 },
+          { "label": "Wed", "value": 4 },
+          { "label": "Thu", "value": 6 },
+          { "label": "Fri", "value": 2 }
+        ],
+        "showAverage": true
+      }
+    }
+  },
+  {
+    "id": "g11_update_countdown_tr",
+    "locale": "tr",
+    "prompt": "Bu geri sayıma ilerleme çubuğu ekle",
+    "selectedWidgetId": "w_countdown_1",
+    "existingWidgets": [
+      {
+        "id": "w_countdown_1",
+        "type": "countdown",
+        "title": "Final Sınavı",
+        "w": 4,
+        "h": 3,
+        "props": {
+          "targetIso": "2027-01-15T09:00:00+03:00",
+          "eventLabel": "YZM301 Final",
+          "showProgress": false
+        }
+      }
+    ],
+    "expectedOp": "update",
+    "expectedType": "countdown",
+    "expectedTargetId": "w_countdown_1",
+    "expectedWidget": {
+      "type": "countdown",
+      "title": "Final Sınavı",
+      "w": 4,
+      "h": 3,
+      "props": {
+        "targetIso": "2027-01-15T09:00:00+03:00",
+        "eventLabel": "YZM301 Final",
+        "showProgress": true,
+        "startIso": "2026-12-18T00:00:00Z"
+      }
+    }
+  },
+  {
+    "id": "g12_delete_weather_tr",
+    "locale": "tr",
+    "prompt": "İstanbul hava durumu kutusunu sil",
+    "selectedWidgetId": "w_weather_1",
+    "existingWidgets": [
+      {
+        "id": "w_weather_1",
+        "type": "weather",
+        "title": "İstanbul Hava Durumu",
+        "w": 4,
+        "h": 3,
+        "props": {
+          "city": "Istanbul",
+          "unit": "C",
+          "showForecast": false
+        }
+      }
+    ],
+    "expectedOp": "delete",
+    "expectedType": null,
+    "expectedTargetId": "w_weather_1"
+  }
+]
