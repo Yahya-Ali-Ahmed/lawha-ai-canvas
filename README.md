@@ -8,7 +8,7 @@
 | **GitHub Deposu (Public)** | https://github.com/Yahya-Ali-Ahmed/lawha-ai-canvas |
 | **Canlı Uygulama (GitHub Pages — Birincil)** | https://yahya-ali-ahmed.github.io/lawha-ai-canvas/ *(statik modda Sağ Üst → Ayarlar'dan kendi Gemini anahtarınızı yalnızca tarayıcı `localStorage`'ına girerek tüm AI özelliklerini kullanabilirsiniz)* |
 | **Opsiyonel Serverless Modu (Vercel)** | [`api/intent.ts`](api/intent.ts) + [`vercel.json`](vercel.json) (`GEMINI_API_KEY` sunucu ortam değişkeni ile anahtarsız proxy kurulumu) |
-| **Demo Videosu (2 dk 21 sn, MP4)** | [`docs/demo/lawha-demo.mp4`](docs/demo/lawha-demo.mp4) *(YouTube Liste Dışı bağlantısı yükleme sonrası eklenecektir)* |
+| **Demo Videosu (2 dk 21 sn)** | [YouTube (Liste Dışı)](https://youtu.be/KzUYV2ZugOc) · Yerel MP4: [`docs/demo/lawha-demo.mp4`](docs/demo/lawha-demo.mp4) |
 | **Altın Eval Seti & Ölçüm** | [`tests/golden.json`](tests/golden.json) · [`tests/golden.cache.json`](tests/golden.cache.json) |
 
 ---
