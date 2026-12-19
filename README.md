@@ -6,8 +6,8 @@
 | Teslim | Bağlantı / Dosya |
 |---|---|
 | **GitHub Deposu (Public)** | https://github.com/Yahya-Ali-Ahmed/lawha-ai-canvas |
-| **Canlı Uygulama (GitHub Pages)** | https://yahya-ali-ahmed.github.io/lawha-ai-canvas/ *(statik modda Sağ Üst → Ayarlar'dan kendi Gemini anahtarınızı `localStorage` üzerinden girebilirsiniz)* |
-| **Vercel Serverless Proxy Desteği** | [`api/intent.ts`](api/intent.ts) + [`vercel.json`](vercel.json) (`GEMINI_API_KEY` sunucu ortam değişkeni ile anahtarsız kullanım) |
+| **Canlı Uygulama (GitHub Pages — Birincil)** | https://yahya-ali-ahmed.github.io/lawha-ai-canvas/ *(statik modda Sağ Üst → Ayarlar'dan kendi Gemini anahtarınızı yalnızca tarayıcı `localStorage`'ına girerek tüm AI özelliklerini kullanabilirsiniz)* |
+| **Opsiyonel Serverless Modu (Vercel)** | [`api/intent.ts`](api/intent.ts) + [`vercel.json`](vercel.json) (`GEMINI_API_KEY` sunucu ortam değişkeni ile anahtarsız proxy kurulumu) |
 | **Demo Videosu (2 dk 21 sn, MP4)** | [`docs/demo/lawha-demo.mp4`](docs/demo/lawha-demo.mp4) *(YouTube Liste Dışı bağlantısı yükleme sonrası eklenecektir)* |
 | **Altın Eval Seti & Ölçüm** | [`tests/golden.json`](tests/golden.json) · [`tests/golden.cache.json`](tests/golden.cache.json) |
 
@@ -103,7 +103,7 @@ flowchart LR
 ## Bilinen Sınırlar
 
 1. **Ücretsiz Katman Hız Sınırı:** Gemini AI Studio ücretsiz katmanında `15 RPM` sınırı bulunur; arka arkaya çok hızlı isteklerde `RATE_LIMITED (429)` dönebilir (arayüz çökmeden Z9 hata bandıyla bildirir).
-2. **Statik Barındırma vs. Serverless Proxy:** GitHub Pages statik olduğu için `/api/intent` sunucu işlevini çalıştırmaz; statik bağlantıda kullanıcı Sağ Üst → *Ayarlar* üzerinden kendi Gemini anahtarını yalnızca tarayıcı `localStorage`'ına kaydederek kullanabilir. Vercel üzerinde yayınlandığında `GEMINI_API_KEY` tamamen sunucuda kalır.
+2. **Statik Barındırma (Birincil: GitHub Pages + BYOK) vs. Opsiyonel Serverless (Vercel):** Birincil canlı yayın olan [GitHub Pages](https://yahya-ali-ahmed.github.io/lawha-ai-canvas/) üzerinde Sağ Üst → *Ayarlar* menüsünden girdiğiniz Gemini API anahtarı yalnızca tarayıcı `localStorage`'ında saklanır ve doğrudan istemciden Gemini REST API'sine bağlanır. İsteğe bağlı olarak Vercel üzerinde yayınlandığında `/api/intent` proxy'si devreye girer ve `GEMINI_API_KEY` tamamen sunucuda kalır.
 3. **Oturum Modu:** Firebase Auth + Firestore entegrasyonu `src/lib/storage.ts` içinde hazırdır (`VITE_FIREBASE_*` tanımlandığında aktif olur); varsayılan kurulumda PM tarafından onaylanan izole kullanıcı adı + `localStorage` oturum yedeği aktiftir (`_PM/DECISIONS.md` S1).
 
 ---
@@ -115,4 +115,4 @@ Bu proje **Antigravity** ortamında **Gemini** (`pro` / `flash`) ve **Claude** (
 1. **Kullanılan adımlar:** Sözleşme ve Zod şeması tasarımı, 10 widget kataloğu ve `react-grid-layout` arayüzü, Vitest/Playwright testleri, canlı `golden.json` değerlendirmesi ve Playwright video/ekran görüntüsü üretimi.
 2. **Yakalanan sorun #1 — Düşünme (thinking) gecikmesi ve `props` şema şişmesi:** İlk denemede `gemini-2.5-flash` büyük iç içe `responseSchema` ve varsayılan thinking tokenları nedeniyle `7.9–18.8 sn` yanıt verip 8 sn zaman aşımına takıldı ve `countdown` içine ilgisiz `targetPerDay` alanı sızdırdı. Model `gemini-flash-lite-latest` olarak sabitlenip `responseSchema` düzleştirildi ve Zod ile sıkılaştırıldı.
 3. **Yakalanan sorun #2 — İsteğe bağlı alanların erken kesilmesi:** `GEMINI_RESPONSE_SCHEMA` içinde `props_json` alanı zorunlu tutulmadığında `temperature: 0` çıktısı `widget_type` sonrası kesildi; `required` listesine `widget_type, title, w, h, props_json` eklenerek canlı altın sette **12/12 (%100)** şema geçerliliğine ulaşıldı.
-4. **Ortam engeli (elle/alternatif çözüm):** Yerleşik tarayıcı oturum kısıtları nedeniyle otomatik Firebase Console ve Vercel OAuth girişi tamamlanamadı; D7 yedeği (`localStorage` izole oturum) etkinleştirildi ve GitHub Pages canlı dağıtımı + Vercel serverless yapılandırması birlikte sunuldu.
+4. **Statik Dağıtım Tercihi (GitHub Pages + BYOK):** Birincil canlı barındırma olarak GitHub Pages seçildi; bu nedenle tarayıcıda izole oturum (`localStorage` — `_PM/DECISIONS.md` D7) ve istemci taraflı BYOK (`localStorage`) Gemini anahtar desteği varsayılan olarak etkinleştirildi. İsteğe bağlı Firebase Auth/Firestore ve Vercel serverless (`api/intent.ts`) desteği de hazır durumdadır.
